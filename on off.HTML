@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ON/OFF Switch</title>
+  <style>
+    #status {
+      font-size: 24px;
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <button onclick="toggle()">ON</button>
+  <div id="status">Status: OFF</div>
+
+  <script>
+    let isOn = false;
+
+    function toggle() {
+      isOn = !isOn;
+      document.querySelector("button").innerText = isOn ? "OFF" : "ON";
+      document.getElementById("status").innerText = "Status: " + (isOn ? "ON" : "OFF");
+    }
+  </script>
+</body>
+</html>
